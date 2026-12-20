@@ -1,7 +1,3 @@
-Claude
-
-
-Index · HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -832,6 +828,41 @@ section[id] { scroll-margin-top: 60px; }
 .arch-panel p { color: rgba(232,244,255,.62); font-size: .9rem; line-height: 1.8; }
 .arch-note { margin-top: .9rem; font: 400 .7rem 'JetBrains Mono', monospace; color: var(--muted); letter-spacing: .06em; }
 @media (max-width: 768px) { .arch-panel { grid-template-columns: 1fr; gap: .8rem; } #architecture { padding: 6rem 6vw; } }
+
+/* ---------- EXPERIENCE ---------- */
+#experience { padding: 8rem 8vw; }
+.exp-card {
+  max-width: 900px; margin: 3rem auto 0; padding: 2rem 2.2rem;
+  background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+  backdrop-filter: blur(14px); position: relative; overflow: hidden;
+  transition: opacity .7s ease, transform .3s ease, border-color .3s, box-shadow .3s;
+}
+.exp-card:hover { transform: translateY(-5px); border-color: rgba(0,200,255,.45); box-shadow: 0 25px 55px rgba(0,0,0,.35); }
+.exp-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  background: linear-gradient(var(--accent), var(--accent2));
+  box-shadow: 0 0 14px var(--accent2);
+}
+.exp-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.exp-left { display: flex; gap: 1.1rem; align-items: center; }
+.exp-logo {
+  width: 56px; height: 56px; border-radius: 10px; flex-shrink: 0;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--blue2), var(--accent));
+  font: 900 1rem 'Orbitron', monospace; color: #fff;
+  box-shadow: 0 0 22px rgba(30,111,255,.35);
+}
+.exp-role { font-family: 'Orbitron', monospace; font-size: 1.1rem; font-weight: 700; color: var(--paper); }
+.exp-company { color: var(--accent2); font-size: .92rem; margin-top: .25rem; }
+.exp-meta { font: 400 .75rem 'JetBrains Mono', monospace; color: var(--muted); margin-top: .35rem; line-height: 1.7; }
+.exp-badge {
+  font: 600 .68rem 'JetBrains Mono', monospace; letter-spacing: .12em;
+  padding: .35rem .9rem; border-radius: 20px;
+  background: rgba(0,200,255,.12); border: 1px solid var(--accent2); color: var(--accent2);
+}
+.exp-card .resume-list { margin-top: 1rem; }
+.exp-card .project-tags { margin-top: 1.3rem; }
+@media (max-width: 768px) { #experience { padding: 6rem 6vw; } .exp-card { padding: 1.5rem; } }
 </style>
 </head>
 <body>
@@ -851,6 +882,7 @@ section[id] { scroll-margin-top: 60px; }
     <li><a href="#skills">Skills</a></li>
     <li><a href="#learning">Learning</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#certifications">Certifications</a></li>
     <li><a href="#architecture">Architecture</a></li>
     <li><a href="#resume">Resume</a></li>
@@ -864,13 +896,13 @@ section[id] { scroll-margin-top: 60px; }
 <!-- HERO -->
 <section id="hero">
   <div id="hero-3d" aria-hidden="true"></div>
-  <div class="hero-tag">// PORTFOLIO — 2026</div>
+  <div class="hero-tag">// PORTFOLIO — 2027</div>
   <h1 class="hero-name">
     <span>SANGAM</span>
     <span class="hero-last">PRAJAPATI</span>
   </h1>
   <div class="hero-title">
-    <span>Aspiring Cloud Engineer</span> · <span>Networking Enthusiast</span> · <span>Lifelong Learner</span>
+    <span>Aspiring Cloud Engineer</span> · <span>L1 Networking Engineer</span> · <span>Lifelong Learner</span>
   </div>
   <p class="hero-desc">
     Cloud Computing enthusiast currently building strong foundations in Linux, Networking, and Python.
@@ -892,7 +924,7 @@ section[id] { scroll-margin-top: 60px; }
     <span class="section-label">// 01. ABOUT ME</span>
     <h2 class="section-title">Who <span class="highlight">Am I?</span></h2>
     <p class="about-text">
-     I am a student and aspiring Cloud Engineer passionate about technology, cloud computing, and system administration. 
+     I am L1 Network Engineer and aspiring Cloud Engineer passionate about technology, cloud computing, and system administration. 
       Currently, I am focusing on Linux, Networking, and Python to build a strong foundation for cloud technologies such as AWS and DevOps.
     </p>
     <p class="about-text">
@@ -1100,10 +1132,47 @@ section[id] { scroll-margin-top: 60px; }
     </div>
   </div>
 </section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="reveal" style="text-align:center; margin-bottom:1rem;">
+    <span class="section-label">// 05. EXPERIENCE</span>
+    <h2 class="section-title">Where I am <span class="highlight">Working</span></h2>
+  </div>
+  <div class="exp-card reveal">
+    <div class="exp-head">
+      <div class="exp-left">
+        <div class="exp-logo">SL</div>
+        <div>
+          <div class="exp-role">L1 Network Engineer</div>
+          <div class="exp-company">SKYLINK Communications · Full-time</div>
+          <div class="exp-meta">Dec 2026 – Present · 1 mo<br>Kolkata, West Bengal, India · On-site</div>
+        </div>
+      </div>
+      <span class="exp-badge">PRESENT</span>
+    </div>
+    <ul class="resume-list">
+      <li>Monitoring network infrastructure and connectivity across 5 sites through a centralized NOC.</li>
+      <li>Monitoring network devices and connectivity using ManageEngine OpManager and EMCO Ping Monitor.</li>
+      <li>Configuring and troubleshooting Cisco and Aruba network devices.</li>
+      <li>Working with routers, managed switches, wireless access points and FortiGate firewalls.</li>
+      <li>Troubleshooting LAN/WLAN/WAN connectivity and TCP/IP issues.</li>
+      <li>Handling VLAN, RPVST, routing and switching-related issues.</li>
+      <li>Performing first-level network diagnostics, monitoring and incident escalation.</li>
+      <li>Supporting network infrastructure and maintaining connectivity.</li>
+    </ul>
+    <div class="project-tags">
+      <span class="tag">NOC</span><span class="tag">OpManager</span><span class="tag">EMCO Ping Monitor</span>
+      <span class="tag">Cisco</span><span class="tag">Aruba</span><span class="tag">FortiGate</span>
+      <span class="tag">VLAN</span><span class="tag">RPVST</span><span class="tag">TCP/IP</span>
+    </div>
+  </div>
+</section>
+
 <!-- CERTIFICATIONS -->
 <section id="certifications">
   <div class="reveal" style="text-align:center; margin-bottom:1rem;">
-    <span class="section-label">// 05. CERTIFICATIONS & TRAINING</span>
+    <span class="section-label">// 06. CERTIFICATIONS & TRAINING</span>
     <h2 class="section-title">My <span class="highlight">Credentials</span></h2>
   </div>
   <div class="cert-grid">
@@ -1156,7 +1225,7 @@ section[id] { scroll-margin-top: 60px; }
 <!-- CLOUD ARCHITECTURE (new, interactive) -->
 <section id="architecture">
   <div class="reveal" style="text-align:center; margin-bottom:1rem;">
-    <span class="section-label">// 06. CLOUD ARCHITECTURE</span>
+    <span class="section-label">// 07. CLOUD ARCHITECTURE</span>
     <h2 class="section-title">How the <span class="highlight">Cloud Flows</span></h2>
     <p class="arch-intro">A reference architecture for a highly available web application, mapped across AWS and Azure. Hover or tap any component to see its role and how traffic reaches it.</p>
   </div>
@@ -1176,14 +1245,14 @@ section[id] { scroll-margin-top: 60px; }
 <!-- RESUME -->
 <section id="resume">
   <div class="reveal" style="text-align:center; margin-bottom:3rem;">
-    <span class="section-label">// 07. RESUME</span>
+    <span class="section-label">// 08. RESUME</span>
     <h2 class="section-title">My <span class="highlight">Resume</span></h2>
   </div>
   <div class="resume-container reveal">
     <div class="resume-header">
       <div>
         <div class="resume-name">SANGAM PRAJAPATI</div>
-        <div style="color:var(--muted);font-size:0.9rem;margin-top:0.3rem;">Network Support Engineer / NOC Technician (Fresher)</div>
+        <div style="color:var(--muted);font-size:0.9rem;margin-top:0.3rem;">L1 Network Engineer / NOC Engineer</div>
       </div>
       <div class="resume-contact">
         <div>📧 prajapatisangam82@gmail.com</div>
@@ -1197,7 +1266,7 @@ section[id] { scroll-margin-top: 60px; }
     <div class="resume-section">
       <div class="resume-section-title">PROFESSIONAL SUMMARY</div>
       <div class="resume-item-desc" style="font-size:0.9rem;">
-        Entry-level Network Support Engineer / NOC Technician with hands-on lab experience in Cisco routing and switching, TCP/IP, IPv4/IPv6, subnetting, VLANs, inter-VLAN routing, OSPF, NAT, ACLs, DHCP and network troubleshooting. Practical experience with Windows Server, Active Directory, DNS, DHCP, Group Policy, Hyper-V/VMware and Linux (Ubuntu, RHEL). CCNA 200-301 trained; certified in Cloud Computing with AI. Seeking an entry-level Network Support, NOC, Help Desk (Tier 1/2) or Network Engineer role.
+        L1 Network Engineer at SKYLINK Communications, monitoring network infrastructure across 5 sites from a centralized NOC. Hands-on experience with Cisco and Aruba devices, FortiGate firewalls, ManageEngine OpManager, VLAN, RPVST, routing and switching, plus lab experience in OSPF, NAT, ACLs, DHCP, TCP/IP, IPv4/IPv6, subnetting and inter-VLAN routing. Practical experience with Windows Server, Active Directory, DNS, DHCP, Group Policy, Hyper-V/VMware and Linux (Ubuntu, RHEL). CCNA 200-301 trained; certified in Cloud Computing with AI. Aiming to grow into Network Engineer and Cloud Engineer roles.
       </div>
     </div>
  
@@ -1206,12 +1275,14 @@ section[id] { scroll-margin-top: 60px; }
       <div class="resume-item">
         <div class="resume-item-sub">Networking (Practised)</div>
         <div class="skills-list">
-          <span class="resume-tag">Cisco Routing & Switching</span><span class="resume-tag">TCP/IP</span>
+          <span class="resume-tag">Cisco Routing & Switching</span><span class="resume-tag">Aruba</span><span class="resume-tag">FortiGate</span>
+          <span class="resume-tag">TCP/IP</span>
           <span class="resume-tag">IPv4 / IPv6</span><span class="resume-tag">Subnetting</span>
-          <span class="resume-tag">VLAN</span><span class="resume-tag">Inter-VLAN Routing</span>
+          <span class="resume-tag">VLAN</span><span class="resume-tag">RPVST</span><span class="resume-tag">Inter-VLAN Routing</span>
           <span class="resume-tag">OSPF</span><span class="resume-tag">NAT</span><span class="resume-tag">ACL</span>
           <span class="resume-tag">DHCP</span><span class="resume-tag">EtherChannel</span>
-          <span class="resume-tag">LAN/WAN Troubleshooting</span><span class="resume-tag">Network Monitoring</span>
+          <span class="resume-tag">LAN/WLAN/WAN Troubleshooting</span><span class="resume-tag">Network Monitoring</span>
+          <span class="resume-tag">ManageEngine OpManager</span><span class="resume-tag">EMCO Ping Monitor</span>
         </div>
         <div class="resume-item-desc" style="margin-top:.5rem;">Basic knowledge: BGP, HSRP</div>
       </div>
@@ -1243,9 +1314,27 @@ section[id] { scroll-margin-top: 60px; }
         </div>
       </div>
     </div>
+
+    <div class="resume-section">
+      <div class="resume-section-title">PROFESSIONAL EXPERIENCE</div>
+      <div class="resume-item">
+        <div class="resume-item-header">
+          <div class="resume-item-title">L1 Network Engineer</div>
+          <div class="resume-item-date">Dec 2026 – Present</div>
+        </div>
+        <div class="resume-item-sub">SKYLINK Communications · Kolkata, West Bengal (On-site, Full-time)</div>
+        <ul class="resume-list">
+          <li>Monitor network infrastructure and connectivity across 5 sites through a centralized NOC.</li>
+          <li>Use ManageEngine OpManager and EMCO Ping Monitor to track device and link status.</li>
+          <li>Configure and troubleshoot Cisco and Aruba devices, including routers, managed switches, wireless access points and FortiGate firewalls.</li>
+          <li>Resolve LAN/WLAN/WAN, TCP/IP, VLAN, RPVST, routing and switching issues.</li>
+          <li>Perform first-level diagnostics, monitoring and incident escalation to maintain connectivity.</li>
+        </ul>
+      </div>
+    </div>
  
     <div class="resume-section">
-      <div class="resume-section-title">RELEVANT EXPERIENCE / HANDS-ON PROJECTS</div>
+      <div class="resume-section-title">RELEVANT HANDS-ON PROJECTS</div>
       <div class="resume-item">
         <div class="resume-item-header">
           <div class="resume-item-title">Enterprise Network Design & Implementation</div>
@@ -1312,7 +1401,7 @@ section[id] { scroll-margin-top: 60px; }
 <!-- CONTACT -->
 <section id="contact">
   <div class="reveal">
-    <span class="section-label">// 08. GET IN TOUCH</span>
+    <span class="section-label">// 09. GET IN TOUCH</span>
     <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
     <p class="contact-desc">
       I'm always open to new opportunities, collaborations, or just a good tech conversation. 
@@ -1963,5 +2052,3 @@ if (FINE && !REDUCE) {
 </script>
 </body>
 </html>
- 
-Claude finished the response
